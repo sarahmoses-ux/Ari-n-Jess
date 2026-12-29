@@ -17,9 +17,9 @@ export const products = [
  {id:'sunday-best-cardigan',name:'Sunday Best Knit Cardigan',category:'Jackets',gender:'Girls',age:'Kids',price:59,colors:['Petal','Oat','Sky'],swatches:['#dca6a6','#d5c9b8','#8eb8c8'],sizes:['2Y','3Y','4Y','5Y','6Y','7Y'],availability:true,newest:8,sales:46,image:photo('photo-1519689680058-324335c77eba'),images:[photo('photo-1519689680058-324335c77eba'),photo('photo-1516627145497-ae6968895b74')],description:'A special little layer in a soft, cosy knit with simple buttons and a keepsake feel. Made to finish party dresses and everyday outfits alike.'}
 ];
 export const categories = [
- {name:'Baby',detail:'For the tiniest adventurers',image:photo('photo-1519689680058-324335c77eba'),tint:'#eef4ed'},
- {name:'Girls',detail:'Made for their own kind of magic',image:photo('photo-1519238263530-99bdd11df2ea'),tint:'#f8e9e5'},
- {name:'Boys',detail:'Everyday looks, big personality',image:photo('photo-1519457431-44ccd64a579b'),tint:'#e7eff1'},
- {name:'Toddler',detail:'Ready, set, explore',image:photo('photo-1503919005314-30d93d07d823'),tint:'#f4efdf'}
+ {name:'Dresses',detail:'Made for little celebrations',image:photo('photo-1519238263530-99bdd11df2ea'),tint:'#f8e9e5'},
+ {name:'Matching Sets',detail:'Lovely looks, all put together',image:photo('photo-1519457431-44ccd64a579b'),tint:'#e7eff1'},
+ {name:'Tops',detail:'Easy favourites for every day',image:photo('photo-1516627145497-ae6968895b74'),tint:'#eef4ed'},
+ {name:'Jackets',detail:'A cosy little finishing touch',image:photo('photo-1519689680058-324335c77eba'),tint:'#f4efdf'}
 ];
 export const navCategories = ['Baby Boy','Baby Girl','Toddler Boy','Toddler Girl',"Boys’ Clothing","Girls’ Clothing",'Dresses','Tops','Trousers & Pants','Shorts','Rompers','Matching Sets','Jackets','Sleepwear','Shoes','Accessories'];
