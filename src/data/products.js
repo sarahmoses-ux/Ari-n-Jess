@@ -47,9 +47,9 @@ export const products = [
 ];
 
 export const categories = [
-  { name: 'Dresses', detail: 'The Founder’s dress collection', image: charlotte, tint: '#f8f5f0' },
-  { name: 'Rompers', detail: 'A little gingham classic', image: theodoreEdward, tint: '#f1f4f7' },
-  { name: 'Shorts', detail: 'The Edward in ivory', image: theodoreEdward, tint: '#f7f5ef' }
+  { name: 'Dresses', detail: 'The Founder’s dress collection', tint: '#f8f5f0' },
+  { name: 'Rompers', detail: 'A little gingham classic', tint: '#f1f4f7' },
+  { name: 'Shorts', detail: 'The Edward in ivory', tint: '#f7f5ef' }
 ];
 
 export const navCategories = ['Dresses', 'Rompers', 'Shorts'];

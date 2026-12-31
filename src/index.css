@@ -46,3 +46,16 @@ body{font-weight:500}
 .hero h1,.shop-heading h1,.simple-heading h1,.section-intro h2,.newsletter h2,.brand-story h2,.product-info h1,.product-name,.checkout-layout h1,.checkout-side h2,.mobile-nav-item,.mega-intro h3{font-weight:600}
 .product-prices,.desktop-nav>button,.primary-button,.text-button,.product-accordions summary,.quick-label,.checkout-button{font-weight:600}
 .product-photo img:first-child,.category-card:hover .category-image img{transform:none}
+
+/* Keep product photos in product views; use type only for homepage navigation. */
+.hero-text-only{grid-template-columns:minmax(0,1fr);padding-left:0}
+.hero-text-only .hero-copy{width:100%;max-width:1120px;margin:0 auto;padding:76px 8.5%}
+.category-type-tile{height:230px;display:flex;flex-direction:column;justify-content:space-between;padding:22px;background:var(--tint);color:#514845}
+.category-type-tile>span{font-size:9px;letter-spacing:.16em;font-weight:600}
+.category-type-tile>b{align-self:center;font:500 clamp(62px,8vw,104px)/1 'Playfair Display',serif;color:#8b6e6c}
+.category-type-tile>svg{align-self:flex-end;width:20px;height:20px}
+.home-collection-link{margin:0 8.5% 82px;padding:42px;background:#f3f1ed;text-align:center}
+.home-collection-link h2{font:600 34px/1.2 'Playfair Display',serif;margin:0 0 10px}
+.home-collection-link>p:not(.eyebrow){max-width:470px;margin:0 auto 19px;color:#6d6561;font-size:12px;line-height:1.7}
+.home-collection-link .primary-button{margin:auto}
+@media(max-width:800px){.hero-text-only .hero-copy{padding:53px 8% 44px}.category-type-tile{height:auto;aspect-ratio:.92;padding:15px}.home-collection-link{margin:0 5% 48px;padding:30px 20px}.home-collection-link h2{font-size:27px}.home-collection-link>p:not(.eyebrow){font-size:10px}}
