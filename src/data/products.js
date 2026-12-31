@@ -2,6 +2,7 @@ import harriet from '../assets/products/harriet-beige-dress.jpeg';
 import bridget from '../assets/products/bridget-coral-dress.jpeg';
 import bridgetBack from '../assets/products/bridget-coral-dress-back.jpeg';
 import charlotte from '../assets/products/charlotte-blue-dress.jpeg';
+import victoria from '../assets/products/victoria-blue-dress.jpeg';
 import audrey from '../assets/products/audrey-pink-dress-front.jpeg';
 import audreyBack from '../assets/products/audrey-pink-dress-back.jpeg';
 import theodoreEdward from '../assets/products/theodore-edward-set.jpeg';
@@ -22,6 +23,11 @@ export const products = [
     id: 'charlotte', name: 'The Charlotte Gingham Dress', category: 'Dresses', gender: 'Girls', age: 'Baby',
     price: 59, colors: ['Blue gingham'], swatches: ['#83a6d2'], sizes: ['9-12 months', '18 months'], availability: true, newest: 5, sales: 5,
     image: charlotte, images: [charlotte], description: 'Blue gingham, a floral bib and delicate lace details make The Charlotte a special little dress.'
+  },
+  {
+    id: 'victoria', name: 'The Victoria Blue Dress', category: 'Dresses', gender: 'Girls', age: 'Kids',
+    price: 109, colors: ['Blue'], swatches: ['#86a9d5'], sizes: ['2Y', '3Y'], availability: true, newest: 4, sales: 4,
+    image: victoria, images: [victoria], description: 'The Victoria is a blue occasion dress finished with layered white lace details.'
   },
   {
     id: 'bridget', name: 'The Bridget Coral Dress', category: 'Dresses', gender: 'Girls', age: 'Kids',
