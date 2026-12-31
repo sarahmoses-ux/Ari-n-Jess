@@ -1,6 +1,6 @@
-# Ari-n-Jess
+# Ari & Jess
 
-A premium children's clothing storefront built with React, Vite, Tailwind CSS, React Router, Lucide, and Framer Motion.
+A children’s clothing storefront built with React and Vite. The catalogue uses the Founder’s Collection product photos and details supplied for Ari & Jess.
 
 ## Run locally
 
@@ -9,10 +9,8 @@ npm install
 npm run dev
 ```
 
-## Build
+## GitHub Pages
 
-```sh
-npm run build
-```
+Every push to `main` builds and deploys the site with the workflow in `.github/workflows/deploy-pages.yml`. In the repository’s **Settings → Pages**, set the build and deployment source to **GitHub Actions**.
 
-The catalogue currently uses replaceable sample products and remote Unsplash photography. Checkout is a review screen and needs a payment provider integration before accepting orders.
+The project uses hash routing so product categories and pages open correctly on static hosting.
