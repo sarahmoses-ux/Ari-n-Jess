@@ -2,7 +2,8 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, ChevronRight, Heart, Star, PackageCheck } from 'lucide-react';
 import { categories } from '../data/products';
-import modelPhoto from '../assets/products/founder-models-crop.jpeg';
+import girlModel from '../assets/products/hero-model-girl.jpeg';
+import boyModel from '../assets/products/hero-model-boy.jpeg';
 
 export default function Home() {
   return <main>
@@ -17,6 +18,10 @@ export default function Home() {
         </div>
         <div className="hero-signoff"><span>Thoughtfully picked, endlessly loved.</span></div>
       </div>
+      <div className="hero-models" aria-label="Ari & Jess child models">
+        <div className="hero-model-portrait"><img src={girlModel} alt="Ari & Jess girl model" /></div>
+        <div className="hero-model-portrait"><img src={boyModel} alt="Ari & Jess boy model" /></div>
+      </div>
     </section>
 
     <section className="promise-strip"><div><Heart /><span>Thoughtfully chosen</span></div><i /><div><Heart /><span>Made for little people</span></div><i /><div><Star /><span>Ready for every adventure</span></div><i /><div><PackageCheck /><span>A lovely little unboxing</span></div></section>
@@ -29,7 +34,7 @@ export default function Home() {
       </Link>)}</div>
     </section>
 
-    <section className="brand-story"><div className="brand-story-image"><img src={modelPhoto} alt="The Ari & Jess child models in their own outfits" /><span className="story-doodle">made<br />with<br /><i>love</i></span></div><div className="brand-story-copy"><p className="eyebrow">A LITTLE NOTE FROM US</p><h2>Childhood is made<br />of <em>little things.</em></h2><p>Meet the little hearts who inspired Ari & Jess. These are our children, wearing the special pieces that started our story.</p><p>Our Founder’s Collection brings together the real outfits we made for little celebrations and lasting family memories.</p><Link className="text-button" to="/about">A little more about us <ArrowRight size={16} /></Link><div className="handwritten">Little stars. Big adventures.</div></div></section>
+    <section className="brand-story brand-story-text"><div className="brand-story-copy"><p className="eyebrow">A LITTLE NOTE FROM US</p><h2>Childhood is made<br />of <em>little things.</em></h2><p>Meet the little hearts who inspired Ari & Jess. Our children are the models behind the brand and the reason we began.</p><p>Our Founder’s Collection brings together the real outfits made for their little celebrations and lasting family memories.</p><Link className="text-button" to="/about">A little more about us <ArrowRight size={16} /></Link><div className="handwritten">Little stars. Big adventures.</div></div></section>
 
     <section className="home-collection-link"><p className="eyebrow">THE FOUNDER’S COLLECTION</p><h2>Every piece, <em>in its place.</em></h2><p>Browse the full collection and find each item with its details, colours, and available sizes.</p><Link className="primary-button" to="/shop">Browse the collection <ArrowRight size={16} /></Link></section>
 
