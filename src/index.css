@@ -35,3 +35,14 @@ body{background:#fbfaf8;color:#302a29}
 @media(max-width:800px){.newsletter{grid-template-columns:1fr;gap:12px}.newsletter-form{grid-column:1}}
 
 @media(max-width:800px){.mobile-menu-section{padding-top:16px}.mobile-menu-section h2{margin:0 0 8px;font:500 12px 'DM Sans',sans-serif;letter-spacing:.04em;color:#756b69}.mobile-shop-types{padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.mobile-shop-types button{min-height:40px;padding:9px 12px;text-align:left;font-size:11px;background:#fff;border-color:#e9e4dd}.mobile-shop-types button:active,.mobile-shop-types button:focus-visible{border-color:#71615d;background:#f3f1ed;outline:0}.mobile-wishlist{margin-top:16px}}
+
+/* Keep complete garment photos visible in every product surface. */
+.hero-image,.category-image img,.product-photo img,.main-image>img,.featured-banner>img,.quick-modal>img,.cart-line>a img,.checkout-item img{object-fit:contain;object-position:center}
+.hero-image,.category-image,.product-photo,.main-image,.featured-banner>img,.quick-modal>img,.cart-line>a img,.checkout-item img{background:#f7f5f1}
+.product-card:hover .product-photo img:first-child{transform:none}
+
+/* Strengthen type contrast across the storefront. */
+body{font-weight:500}
+.hero h1,.shop-heading h1,.simple-heading h1,.section-intro h2,.newsletter h2,.brand-story h2,.product-info h1,.product-name,.checkout-layout h1,.checkout-side h2,.mobile-nav-item,.mega-intro h3{font-weight:600}
+.product-prices,.desktop-nav>button,.primary-button,.text-button,.product-accordions summary,.quick-label,.checkout-button{font-weight:600}
+.product-photo img:first-child,.category-card:hover .category-image img{transform:none}
