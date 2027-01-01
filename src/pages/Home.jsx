@@ -28,7 +28,7 @@ export default function Home() {
     <section className="promise-strip"><div><Heart /><span>Thoughtfully chosen</span></div><i /><div><Heart /><span>Made for little people</span></div><i /><div><Star /><span>Ready for every adventure</span></div><i /><div><PackageCheck /><span>A lovely little unboxing</span></div></section>
 
     <section className="home-categories">
-      <div className="section-intro"><div><p className="eyebrow">THE FOUNDER’S COLLECTION</p><h2>Find their <em>little favourite.</em></h2></div><Link to="/shop">Shop everything <ChevronRight size={15} /></Link></div>
+      <div className="section-intro"><div><p className="eyebrow">THE FOUNDER’S COLLECTION</p><h2>Find their <em>little favorite.</em></h2></div><Link to="/shop">Shop everything <ChevronRight size={15} /></Link></div>
       <div className="category-grid">{homeCategories.map((category, index) => <Link key={category.name} to={category.href || `/shop?category=${encodeURIComponent(category.name)}`} className={`category-card category-${index}`} style={{ '--tint': category.tint }}>
         <div className="category-type-tile"><span>THE FOUNDER’S COLLECTION</span><h3>{category.name}</h3><p>{category.detail}</p><ArrowRight /></div>
       </Link>)}</div>

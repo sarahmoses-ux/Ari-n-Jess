@@ -1,6 +1,6 @@
 # Ari & Jess
 
-A children’s clothing storefront built with React and Vite. The catalogue uses the Founder’s Collection product photos and details supplied for Ari & Jess.
+A children’s clothing storefront built with React and Vite. The catalog uses the Founder’s Collection product photos and details supplied for Ari & Jess.
 
 ## Run locally
 
