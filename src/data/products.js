@@ -12,7 +12,7 @@ export const products = [
   {
     id: 'theodore', name: 'The Theodore Gingham Romper', category: 'Rompers', gender: 'Boys', age: 'Toddler',
     price: 29, colors: ['Blue gingham'], swatches: ['#8daed5'], sizes: ['2Y', '3Y'], availability: true, newest: 7, sales: 7,
-    image: theodoreEdward, images: [theodoreEdward], description: 'A blue gingham little outfit with a classic rounded collar. Part of the Ari & Jess Founder’s Collection.'
+    image: theodoreEdward, images: [theodoreEdward], description: 'A blue gingham little outfit with a classic rounded collar. Part of the Ari ’n’ Jess Founder’s Collection.'
   },
   {
     id: 'edward', name: 'The Edward Shorts', category: 'Shorts', gender: 'Boys', age: 'Toddler',
@@ -47,9 +47,9 @@ export const products = [
 ];
 
 export const categories = [
-  { name: 'Dresses', detail: 'The Founder’s dress collection', tint: '#f8f5f0' },
-  { name: 'Rompers', detail: 'A little gingham classic', tint: '#f1f4f7' },
-  { name: 'Shorts', detail: 'The Edward in ivory', tint: '#f7f5ef' }
+  { name: 'Dresses', detail: 'Timeless little treasures.', tint: '#f8f5f0' },
+  { name: 'Rompers', detail: 'Little classics for big adventures.', tint: '#f1f4f7' },
+  { name: 'Shorts', detail: 'Made for little explorers.', tint: '#f7f5ef' }
 ];
 
 export const navCategories = ['Dresses', 'Rompers', 'Shorts'];

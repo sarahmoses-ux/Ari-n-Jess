@@ -29,10 +29,10 @@ export default function Header({ onCart }) {
   }, [menu]);
 
   return <>
-    <div className="announcement">A little something for your next adventure <span className="announce-dot">·</span> <b>Complimentary gift wrap on every order</b></div>
+    <div className="announcement">Welcome to Ari ’n’ Jess <span className="announce-dot">·</span> <b>Little stars. Big adventures.</b></div>
     <header className="site-header">
       <button className="icon-btn mobile-menu" aria-label="Open shopping categories" aria-expanded={menu} onClick={() => setMenu(true)}><Menu size={21} /></button>
-      <Link to="/" className="brand"><img src={logo} alt="Ari 'n' Jess — Little stars. Big adventures." /></Link>
+      <Link to="/" className="brand"><img src={logo} alt="Ari ’n’ Jess — Little stars. Big adventures." /></Link>
       <nav className="desktop-nav" onMouseLeave={() => setHover('')}>
         {primaryLinks.map(([label, category]) => <button key={label} onMouseEnter={() => setHover(label)} onClick={() => shop(category)}>{label}<ChevronDown size={12} /></button>)}
         {hover && <div className="mega" onMouseEnter={() => setHover(hover)}>
